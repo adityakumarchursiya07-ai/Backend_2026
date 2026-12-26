@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "field": "Electronics",
+    "price": 499.99
+  },
+  {
+    "id": 2,
+    "field": "Home & Kitchen",
+    "price": 79.50
+  },
+  {
+    "id": 3,
+    "field": "Apparel",
+    "price": 34.00
+  },
+  {
+    "id": 4,
+    "field": "Books",
+    "price": 18.99
+  },
+  {
+    "id": 5,
+    "field": "Sports & Outdoors",
+    "price": 120.00
+  },
+  {
+    "id": 6,
+    "field": "Beauty & Personal Care",
+    "price": 24.75
+  },
+  {
+    "id": 7,
+    "field": "Electronics",
+    "price": 89.99
+  },
+  {
+    "id": 8,
+    "field": "Toys & Games",
+    "price": 29.95
+  },
+  {
+    "id": 9,
+    "field": "Automotive",
+    "price": 65.00
+  },
+  {
+    "id": 10,
+    "field": "Office Supplies",
+    "price": 14.25
+  },
+  {
+    "id": 11,
+    "field": "Health & Wellness",
+    "price": 42.50
+  },
+  {
+    "id": 12,
+    "field": "Apparel",
+    "price": 55.00
+  },
+  {
+    "id": 13,
+    "field": "Home & Kitchen",
+    "price": 149.00
+  },
+  {
+    "id": 14,
+    "field": "Pet Supplies",
+    "price": 31.80
+  },
+  {
+    "id": 15,
+    "field": "Electronics",
+    "price": 1299.00
+  },
+  {
+    "id": 16,
+    "field": "Groceries",
+    "price": 12.40
+  },
+  {
+    "id": 17,
+    "field": "Sports & Outdoors",
+    "price": 45.99
+  },
+  {
+    "id": 18,
+    "field": "Books",
+    "price": 22.00
+  },
+  {
+    "id": 19,
+    "field": "Beauty & Personal Care",
+    "price": 38.00
+  },
+  {
+    "id": 20,
+    "field": "Office Supplies",
+    "price": 199.99
+  }
+]
