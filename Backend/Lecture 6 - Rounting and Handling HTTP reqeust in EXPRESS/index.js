@@ -1,12 +1,14 @@
-import express from "express";
+import express, { text } from "express";
 import products from "./products.json" with {type: "json"}
+
 
 // console.log(products);
 
 const app = express();
 
-
-
+app.use(express.text())
+app.use(express.json())
+ 
 const students = [
     {
         "id": 1,
@@ -60,6 +62,26 @@ app.get("/products", (req, res) => {
     }
 res.json(result) 
   
+})
+
+
+app.post("/products", (req , res)=>{
+    console.log(req.body);
+
+    const {field , price} = req.body ; 
+    let newId = products.length +1 ;
+
+    const newItem = {
+        id : newId, 
+        field, 
+        price
+    }
+    products.push(newItem);
+
+    res.status(201).json({
+        data: newItem , 
+        message : "Successfully created"
+    })
 })
 
 
